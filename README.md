@@ -1,6 +1,6 @@
 # Custom BB plugins
 
-Source for Browse and Beacon. BB loads the installed plugins in place from this checkout. MCPs moved into the BB fork as the built-in `plugins/mcps` (`bb plugin install builtin:mcps`); `bb-plugin-mcps` here is retained as history only and must not be installed. Browse is retained as source but is no longer installed; Cua Driver and BB Browser Automation have also been removed from BB. Wayfinder was deleted; its successor, the built-in `computer` plugin, lives in the BB fork itself, not in this checkout.
+Source for Browse, Beacon, and Routines. BB loads the installed plugins in place from this checkout. MCPs moved into the BB fork as the built-in `plugins/mcps` (`bb plugin install builtin:mcps`); `bb-plugin-mcps` here is retained as history only and must not be installed. Browse is retained as source but is no longer installed; Cua Driver and BB Browser Automation have also been removed from BB. Wayfinder was deleted; its successor, the built-in `computer` plugin, lives in the BB fork itself, not in this checkout.
 
 The GitHub remote is [https://github.com/g4f4r0/bb-plugins](https://github.com/g4f4r0/bb-plugins)
 
@@ -10,6 +10,7 @@ Do not install these from a thread workspace, `/tmp`, or a throwaway worktree. I
 | Plugin   | ID         | Directory            |
 | -------- | ---------- | -------------------- |
 | Beacon   | `beacon`   | `bb-plugin-beacon`   |
+| Routines | `g4f4r0-routines` | `bb-plugin-g4f4r0-routines` |
 | Voice tools | `voice-tools` | `bb-plugin-g4f4r0-voice-tools` |
 
 
