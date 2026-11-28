@@ -267,10 +267,13 @@ function Waveform({ stream }: { stream: MediaStream | null }) {
       g.fillStyle = getComputedStyle(el).color;
       const count = Math.floor((width + BAR_GAP) / (BAR_WIDTH + BAR_GAP));
       if (levels.length > count) levels.splice(0, levels.length - count);
+      // Spread the leftover width across the gaps so the first bar starts at
+      // the left edge and the newest ends exactly at the right edge.
+      const step = count > 1 ? (width - BAR_WIDTH) / (count - 1) : 0;
       for (let i = 0; i < count; i++) {
         const level = levels[levels.length - count + i] ?? 0;
         const h = Math.max(BAR_WIDTH, level * height);
-        const x = i * (BAR_WIDTH + BAR_GAP);
+        const x = i * step;
         g.beginPath();
         g.roundRect(x, (height - h) / 2, BAR_WIDTH, h, BAR_RADIUS);
         g.fill();
